@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Examples</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <header class="bg-primary text-white text-center py-4">
+    <h1>HTML Examples</h1>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Home</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">What is Full Stack?</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2>Working HTML Examples</h2>
+
+    <!-- Example 1: Semantic Tags -->
+    <div class="example-box">
+      <h5>1. Semantic HTML Structure</h5>
+      <article>
+        <header>
+          <h6>Blog Post Title</h6>
+          <p><small>Published on Oct 10, 2025</small></p>
+        </header>
+        <p>This is a sample blog post using semantic tags like <code>&lt;article&gt;</code>, <code>&lt;header&gt;</code>, and <code>&lt;footer&gt;</code>.</p>
+        <footer>
+          <p><small>Written by Kushal</small></p>
+        </footer>
+      </article>
+      <p><small>✔ Semantic HTML improves accessibility and SEO by clearly defining content roles.</small></p>
+      <div class="border rounded bg-light p-3 mt-2">
+        <strong>Result:</strong>
+        <div>
+          <article>
+            <header>
+              <h6>Blog Post Title</h6>
+              <p><small>Published on Oct 10, 2025</small></p>
+            </header>
+            <p>This is a sample blog post using semantic tags.</p>
+            <footer>
+              <p><small>Written by Kushal</small></p>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 2: Lists -->
+    <div class="example-box">
+      <h5>2. Ordered and Unordered Lists</h5>
+      <ol>
+        <li>Learn HTML</li>
+        <li>Master CSS</li>
+        <li>Build with JavaScript</li>
+      </ol>
+      <ul>
+        <li>Frontend</li>
+        <li>Backend</li>
+        <li>Database</li>
+      </ul>
+      <p><small>✔ Use <code><ol></code> for ordered steps and <code><ul></code> for bullet points.</small></p>
+      <div class="border rounded bg-light p-3 mt-2">
+        <strong>Result:</strong>
+        <div>
+          <ol>
+            <li>Learn HTML</li>
+            <li>Master CSS</li>
+            <li>Build with JavaScript</li>
+          </ol>
+          <ul>
+            <li>Frontend</li>
+            <li>Backend</li>
+            <li>Database</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 3: Table -->
+    <div class="example-box">
+      <h5>3. HTML Table</h5>
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kushal Ghimire</td>
+            <td>Full Stack Dev</td>
+            <td>A+</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><small>✔ Tables organize data clearly using <code><table></code>, <code><thead></code>, <code><tbody></code>.</small></p>
+      <div class="border rounded bg-light p-3 mt-2">
+        <strong>Result:</strong>
+        <div>
+          <table class="table table-bordered">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Kushal Ghimire</td>
+                <td>Full Stack Dev</td>
+                <td>A+</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 4: Form -->
+    <div class="example-box">
+      <h5>4. Input Form</h5>
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" placeholder="Enter your name" required />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Enter your email" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <p><small>✔ Forms collect user input using <code><input></code>, <code><label></code>, and validation.</small></p>
+      <div class="border rounded bg-light p-3 mt-2">
+        <strong>Result:</strong>
+        <div>
+          <form>
+            <div class="mb-3">
+              <label for="result-name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="result-name" placeholder="Enter your name" />
+            </div>
+            <div class="mb-3">
+              <label for="result-email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="result-email" placeholder="Enter your email" />
+            </div>
+            <button type="button" class="btn btn-primary" disabled>Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Example 5: Multimedia -->
+    <div class="example-box">
+      <h5>5. Image and Video</h5>
+      <img src="images/placeholder.jpg" alt="Placeholder Image" class="img-fluid mb-2" style="max-height: 150px;">
+      <p><small>✔ Always use <code>alt</code> text for accessibility.</small></p>
+      <!-- Optional: embed a YouTube video or local video -->
+      <video controls style="max-width: 100%;" aria-label="Sample video demo">
+        <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p><small>✔ <code><img></code> and <code><video></code> add rich media to websites.</small></p>
+      <div class="border rounded bg-light p-3 mt-2">
+        <strong>Result:</strong>
+        <div>
+          <img src="images/placeholder.jpg" alt="Placeholder Image" class="img-fluid mb-2" style="max-height: 150px;">
+          <video controls style="max-width: 100%;" aria-label="Sample video demo">
+            <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    &copy; <span id="year"></span> Kushal Ghimire | Student ID: 240815248 | ISMT College Chitwan
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

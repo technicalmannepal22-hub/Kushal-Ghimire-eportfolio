@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Examples</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <header class="bg-primary text-white text-center py-4">
+    <h1>JavaScript Examples</h1>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Home</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">What is Full Stack?</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section class="container my-5">
+      <div class="card shadow-sm mb-4">
+        <div class="card-header bg-primary text-white">
+          <h2 class="mb-0">About JavaScript</h2>
+        </div>
+        <div class="card-body">
+          <p>
+            <strong>JavaScript</strong> is the language that brings your website to life! It lets you create interactive, dynamic, and fun experiences for users—like forms, animations, calculators, and more. With JavaScript, your web pages can respond instantly to clicks, input, and changes, making everything feel smooth and modern.
+          </p>
+          <strong>Tip:</strong> Try the examples below to see how JavaScript can make your site smarter and more engaging!
+        </div>
+      </div>
+    </section>
+    <!-- ...existing code for other examples... -->
+    <!-- ...existing code for other examples... -->
+    <h2>Interactive JavaScript Examples</h2>
+
+    <div class="example-box">
+      <h5>1. Background Color Changer</h5>
+      <button onclick="changeBg('lightblue')" class="btn btn-sm btn-info">Blue</button>
+      <button onclick="changeBg('lightcoral')" class="btn btn-sm btn-danger">Red</button>
+      <button onclick="changeBg('white')" class="btn btn-sm btn-secondary">Reset</button>
+      <p><small>✔ Changes page background using <code>document.body.style</code>.</small></p>
+    </div>
+
+    <div class="example-box">
+      <h5>2. Form Validation</h5>
+      <input type="email" id="emailInput" class="form-control w-50 mb-2" placeholder="Enter email">
+      <button onclick="validateEmail()" class="btn btn-warning btn-sm">Validate</button>
+      <p id="emailMsg"></p>
+      <p><small>✔ Checks if email contains '@' and displays feedback.</small></p>
+    </div>
+
+    <div class="example-box">
+      <h5>3. Simple Calculator</h5>
+      <div class="mb-2">
+        <label for="calcType" class="form-label me-2">Type:</label>
+        <select id="calcType" class="form-select w-auto d-inline-block">
+          <option value="add">Add</option>
+          <option value="subtract">Subtract</option>
+          <option value="multiply">Multiply</option>
+          <option value="divide">Divide</option>
+        </select>
+      </div>
+      <div class="mb-2 d-flex align-items-center gap-2">
+        <label for="inputCount" class="form-label me-2">How many numbers?</label>
+        <button type="button" class="btn btn-outline-secondary btn-sm" onclick="changeInputCount(-1)">-</button>
+        <input type="number" id="inputCount" class="form-control w-25 d-inline-block" min="2" max="10" value="2" onchange="renderNumberInputs()">
+        <button type="button" class="btn btn-outline-secondary btn-sm" onclick="changeInputCount(1)">+</button>
+      </div>
+      <div id="numberInputs"></div>
+      <button onclick="calculateNumbers()" class="btn btn-primary">Calculate</button>
+      <div class="border rounded bg-light p-2 mt-2 w-50" id="resultBox" style="min-height:2.5em; display: flex; align-items: center;">
+        <strong class="me-2">Result:</strong>
+        <span id="result">&nbsp;</span>
+      </div>
+      <p><small>✔ Adds two numbers and displays result dynamically.</small></p>
+    </div>
+
+    <div class="example-box">
+      <h5>4. To-Do-List</h5>
+  <input type="text" id="taskInput" class="form-control w-50 mb-2" placeholder="Add task">
+  <button onclick="addTask()" class="btn btn-success btn-sm">Add</button>
+  <ul id="taskList" class="list-group"></ul>
+  <p><small>✔ Dynamically adds tasks using DOM manipulation. Each task is numbered and can be marked as pending or done.</small></p>
+    </div>
+      <div class="example-box">
+        <h5>5. World Time Zones</h5>
+        <div id="worldTime" class="mb-3"></div>
+        <p><small>✔ Shows the current time in different countries using JavaScript and the Intl API.</small></p>
+      </div>
+
+    <div class="example-box">
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    &copy; <span id="year"></span> Kushal Ghimire | Student ID: 240815248 | ISMT College Chitwan
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    function updateWorldTime() {
+      const zones = [
+        { name: "Nepal", tz: "Asia/Kathmandu" },
+        { name: "India", tz: "Asia/Kolkata" },
+        { name: "USA (New York)", tz: "America/New_York" },
+        { name: "UK", tz: "Europe/London" },
+        { name: "Japan", tz: "Asia/Tokyo" },
+        { name: "Australia (Sydney)", tz: "Australia/Sydney" }
+      ];
+      const now = new Date();
+      let html = '<table class="table table-bordered w-auto"><thead><tr><th>Country</th><th>Time</th></tr></thead><tbody>';
+      zones.forEach(zone => {
+        const time = now.toLocaleString('en-US', { timeZone: zone.tz, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+        html += `<tr><td>${zone.name}</td><td>${time}</td></tr>`;
+      });
+      html += '</tbody></table>';
+      document.getElementById('worldTime').innerHTML = html;
+    }
+    setInterval(updateWorldTime, 1000);
+    updateWorldTime();
+  </script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
